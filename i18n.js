@@ -1,6 +1,5 @@
 export default {
   nl: {
-    description: 'Voer API-verzoeken uit vanuit .http-bestanden, bekijk het antwoord naast je code en bespreek een geselecteerd fragment met je Stellar-agent.',
     openCommand: 'API Client: Openen', openFileCommand: 'Openen in API Client',
     openRequestCommand: 'Verzoek bij cursor openen in API Client', openInEditor: 'Open in editor',
     timeoutLabel: 'Time-out', timeoutHelp: 'Maximale duur van een HTTP-verzoek in seconden.',
@@ -54,7 +53,6 @@ export default {
     secretInMessage: 'Het bericht bevat een bekend geheim. Verwijder het vóór het versturen.',
   },
   en: {
-    description: 'Run API requests from .http files, inspect responses beside your code, and share a selected excerpt with your Stellar agent.',
     openCommand: 'API Client: Open', openFileCommand: 'Open in API Client',
     openRequestCommand: 'Open request at cursor in API Client', openInEditor: 'Open in editor',
     timeoutLabel: 'Timeout', timeoutHelp: 'Maximum duration of an HTTP request in seconds.',
