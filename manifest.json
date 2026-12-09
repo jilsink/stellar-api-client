@@ -1,0 +1,25 @@
+{
+  "$schema": "../manifest.schema.json",
+  "name": "api-client",
+  "displayName": "API Client",
+  "version": "0.1.1",
+  "description": "%description%",
+  "icon": "icon.png",
+  "main": "main.mjs",
+  "engines": { "stellar": ">=2.0.15" },
+  "permissions": ["files", "network"],
+  "activityBar": { "title": "API Client", "command": "api-client.open" },
+  "panels": [{ "id": "client", "title": "API Client" }],
+  "commands": [
+    { "id": "api-client.open", "title": "%openCommand%" },
+    { "id": "api-client.open-file", "title": "%openFileCommand%" }
+  ],
+  "menus": {
+    "explorer": [{ "command": "api-client.open-file", "when": { "extensions": [".http"], "folders": false } }],
+    "editor": [{ "command": "api-client.open-file", "title": "%openRequestCommand%", "when": { "languages": ["stellar-api-http"] } }]
+  },
+  "languages": [{ "id": "stellar-api-http", "name": "HTTP Request", "extensions": [".http"], "grammar": "languages/http.json" }],
+  "settings": [
+    { "key": "api-client.timeout", "type": "number", "label": "%timeoutLabel%", "description": "%timeoutHelp%", "default": 30, "min": 1, "max": 120 }
+  ]
+}
