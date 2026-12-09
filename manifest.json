@@ -1,8 +1,10 @@
 {
   "$schema": "../manifest.schema.json",
   "name": "api-client",
+  "publisher": "jilsink",
   "displayName": "API Client",
   "version": "0.1.1",
+  "repository": "jilsink/stellar-api-client",
   "description": "%description%",
   "icon": "icon.png",
   "main": "main.mjs",

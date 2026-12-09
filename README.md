@@ -4,7 +4,9 @@ API Client is een Stellar Studio-extensie waarmee je API-verzoeken uit `.http`-b
 
 ## Installeren
 
-Open in Stellar Studio 2.0.15 of nieuwer het commandopalet en kies **Extensie koppelen uit map**. Selecteer de hoofdmap van deze repo, waar `manifest.json` staat. Open **API Client** via de activiteitenbalk of het commandopalet.
+Open in Stellar Studio 2.0.15 of nieuwer **Extensies**, zoek in de catalogus naar **API Client** van **jilsink** en kies **Installeren**. Open daarna **API Client** via de activiteitenbalk of het commandopalet.
+
+Werk je vanuit een lokale checkout? Kies **Extensie koppelen uit map** in het commandopalet en selecteer de hoofdmap met `manifest.json`.
 
 ## Zo werkt het
 
@@ -63,8 +65,16 @@ Ja. Start de API in je project en gebruik het adres en de poort waarop die draai
 **Waar zet ik een API-token?**  
 Stel het token in bij **Omgevingen** en vink **Geheim** aan. Bewaar de verwijzing, bijvoorbeeld `Authorization: Bearer {{secret.token}}`, in je `.http`-bestand. Stellar bewaart het token versleuteld via zijn Secrets API.
 
+**Waarom vraagt de extensie om bestands- en netwerktoegang?**
+
+Met bestandstoegang leest API Client het gekozen `.http`-bestand in je project. Netwerktoegang is nodig om het verzoek uit te voeren. Het voorbeeld in het lege paneel werkt ook zonder netwerkverkeer.
+
 **Wat krijgt mijn agent te zien?**  
 Vóór het versturen controleer je het bericht dat je agent krijgt. Het bevat standaard de methode, het afgeschermde URL-pad, de status, de responstijd en de bestandsnaam met het regelnummer. Gebruikersgegevens in de URL, querywaarden en het URL-fragment blijven afgeschermd. Headers en de inhoud van het verzoek en antwoord voeg je zelf toe. Bekende geheime headers worden daarbij afgeschermd.
+
+## Ondersteuning
+
+Meld een probleem of suggestie via [GitHub Issues](https://github.com/jilsink/stellar-api-client/issues). Vermeld je Stellar-versie en voeg zo mogelijk een klein `.http`-voorbeeld toe met fictieve waarden.
 
 ## Documentatie
 
